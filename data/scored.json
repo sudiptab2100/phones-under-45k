@@ -1,0 +1,890 @@
+{
+ "best_ratio_id": "motorola-edge-70-fusion",
+ "pick": "redmi-turbo-5",
+ "winners": {
+  "perf": "oppo-k13-turbo-pro",
+  "camera": "nothing-phone-4a",
+  "battery": "vivo-t5-pro",
+  "display": "realme-p4s",
+  "software": "samsung-galaxy-a27",
+  "build": "motorola-edge-70",
+  "value": "motorola-edge-70-fusion"
+ },
+ "phones": [
+  {
+   "id": "motorola-edge-70-pro",
+   "name": "Motorola Edge 70 Pro",
+   "status": "in",
+   "price": 39999,
+   "overall": 7.468,
+   "q": 7.384,
+   "scores": {
+    "perf": 8.542,
+    "camera": 7.067,
+    "battery": 6.858,
+    "display": 8.688,
+    "software": 5.809,
+    "build": 7.34,
+    "value": 7.973
+   },
+   "cover": {
+    "perf": 1,
+    "camera": 1,
+    "battery": 1,
+    "display": 1,
+    "software": 1,
+    "build": 1
+   },
+   "rank": {
+    "perf": 4,
+    "camera": 7,
+    "battery": 12,
+    "display": 3,
+    "software": 10,
+    "build": 12,
+    "value": 9,
+    "overall": 4
+   }
+  },
+  {
+   "id": "motorola-edge-70",
+   "name": "Motorola Edge 70",
+   "status": "in",
+   "price": 34949,
+   "overall": 7.207,
+   "q": 6.972,
+   "scores": {
+    "perf": 6.124,
+    "camera": 7.067,
+    "battery": 6.498,
+    "display": 8.114,
+    "software": 4.43,
+    "build": 9.6,
+    "value": 8.616
+   },
+   "cover": {
+    "perf": 1,
+    "camera": 1,
+    "battery": 1,
+    "display": 1,
+    "software": 1,
+    "build": 1
+   },
+   "rank": {
+    "perf": 8,
+    "camera": 6,
+    "battery": 14,
+    "display": 8,
+    "software": 17,
+    "build": 1,
+    "value": 3,
+    "overall": 9
+   }
+  },
+  {
+   "id": "redmi-turbo-5",
+   "name": "Redmi Turbo 5",
+   "status": "in",
+   "price": 43999,
+   "overall": 7.775,
+   "q": 7.796,
+   "scores": {
+    "perf": 8.71,
+    "camera": 6.583,
+    "battery": 7.843,
+    "display": 7.405,
+    "software": 6.673,
+    "build": 9.56,
+    "value": 7.652
+   },
+   "cover": {
+    "perf": 1,
+    "camera": 1,
+    "battery": 1,
+    "display": 1,
+    "software": 1,
+    "build": 1
+   },
+   "rank": {
+    "perf": 2,
+    "camera": 13,
+    "battery": 4,
+    "display": 11,
+    "software": 4,
+    "build": 3,
+    "value": 12,
+    "overall": 1
+   }
+  },
+  {
+   "id": "redmi-note-15-pro-plus",
+   "name": "Redmi Note 15 Pro+",
+   "status": "in",
+   "price": 38499,
+   "overall": 7.008,
+   "q": 6.888,
+   "scores": {
+    "perf": 4.994,
+    "camera": 6.832,
+    "battery": 7.159,
+    "display": 7.177,
+    "software": 6.167,
+    "build": 9,
+    "value": 7.728
+   },
+   "cover": {
+    "perf": 1,
+    "camera": 1,
+    "battery": 1,
+    "display": 1,
+    "software": 1,
+    "build": 1
+   },
+   "rank": {
+    "perf": 17,
+    "camera": 10,
+    "battery": 10,
+    "display": 13,
+    "software": 8,
+    "build": 7,
+    "value": 11,
+    "overall": 10
+   }
+  },
+  {
+   "id": "poco-x8-pro",
+   "name": "POCO X8 Pro",
+   "status": "in",
+   "price": 39999,
+   "overall": 7.62,
+   "q": 7.535,
+   "scores": {
+    "perf": 8.591,
+    "camera": 6.048,
+    "battery": 7.285,
+    "display": 7.342,
+    "software": 6.345,
+    "build": 9.596,
+    "value": 8.136
+   },
+   "cover": {
+    "perf": 1,
+    "camera": 1,
+    "battery": 1,
+    "display": 1,
+    "software": 1,
+    "build": 1
+   },
+   "rank": {
+    "perf": 3,
+    "camera": 19,
+    "battery": 8,
+    "display": 12,
+    "software": 7,
+    "build": 2,
+    "value": 6,
+    "overall": 2
+   }
+  },
+  {
+   "id": "vivo-t5-pro",
+   "name": "vivo T5 Pro",
+   "status": "in",
+   "price": 38815,
+   "overall": 7.327,
+   "q": 7.211,
+   "scores": {
+    "perf": 5.452,
+    "camera": 6.118,
+    "battery": 8.604,
+    "display": 8.366,
+    "software": 5.321,
+    "build": 9.404,
+    "value": 8.024
+   },
+   "cover": {
+    "perf": 1,
+    "camera": 1,
+    "battery": 1,
+    "display": 1,
+    "software": 1,
+    "build": 1
+   },
+   "rank": {
+    "perf": 10,
+    "camera": 17,
+    "battery": 1,
+    "display": 6,
+    "software": 14,
+    "build": 4,
+    "value": 7,
+    "overall": 7
+   }
+  },
+  {
+   "id": "vivo-v70-fe",
+   "name": "vivo V70 FE",
+   "status": "in",
+   "price": 44999,
+   "overall": 6.584,
+   "q": 6.622,
+   "scores": {
+    "perf": 5.224,
+    "camera": 6.702,
+    "battery": 7.356,
+    "display": 6.64,
+    "software": 6.524,
+    "build": 7.284,
+    "value": 6.355
+   },
+   "cover": {
+    "perf": 1,
+    "camera": 1,
+    "battery": 1,
+    "display": 1,
+    "software": 1,
+    "build": 1
+   },
+   "rank": {
+    "perf": 13,
+    "camera": 11,
+    "battery": 6,
+    "display": 15,
+    "software": 6,
+    "build": 14,
+    "value": 18,
+    "overall": 14
+   }
+  },
+  {
+   "id": "iqoo-z11",
+   "name": "iQOO Z11",
+   "status": "in",
+   "price": 34999,
+   "overall": 6.703,
+   "q": 6.486,
+   "scores": {
+    "perf": 5.221,
+    "camera": 6.483,
+    "battery": 6.696,
+    "display": 7.447,
+    "software": 5.811,
+    "build": 7.26,
+    "value": 8.004
+   },
+   "cover": {
+    "perf": 1,
+    "camera": 1,
+    "battery": 1,
+    "display": 1,
+    "software": 1,
+    "build": 1
+   },
+   "rank": {
+    "perf": 14,
+    "camera": 15,
+    "battery": 13,
+    "display": 10,
+    "software": 9,
+    "build": 15,
+    "value": 8,
+    "overall": 13
+   }
+  },
+  {
+   "id": "oneplus-nord-ce-6",
+   "name": "OnePlus Nord CE 6",
+   "status": "in",
+   "price": 37840,
+   "overall": 6.527,
+   "q": 6.398,
+   "scores": {
+    "perf": 5.273,
+    "camera": 5.778,
+    "battery": 7.964,
+    "display": 7.702,
+    "software": 4.35,
+    "build": 7.32,
+    "value": 7.302
+   },
+   "cover": {
+    "perf": 1,
+    "camera": 1,
+    "battery": 1,
+    "display": 1,
+    "software": 1,
+    "build": 1
+   },
+   "rank": {
+    "perf": 12,
+    "camera": 21,
+    "battery": 3,
+    "display": 9,
+    "software": 19,
+    "build": 13,
+    "value": 14,
+    "overall": 15
+   }
+  },
+  {
+   "id": "oppo-k13-turbo-pro",
+   "name": "OPPO K13 Turbo Pro",
+   "status": "in",
+   "price": 42999,
+   "overall": 6.102,
+   "q": 6.099,
+   "scores": {
+    "perf": 9.113,
+    "camera": 5.794,
+    "battery": 7.25,
+    "display": 6.414,
+    "software": 2.818,
+    "build": 5.204,
+    "value": 6.126
+   },
+   "cover": {
+    "perf": 1,
+    "camera": 0.8,
+    "battery": 1,
+    "display": 1,
+    "software": 1,
+    "build": 1
+   },
+   "rank": {
+    "perf": 1,
+    "camera": 20,
+    "battery": 9,
+    "display": 18,
+    "software": 20,
+    "build": 19,
+    "value": 20,
+    "overall": 21
+   }
+  },
+  {
+   "id": "realme-16-pro",
+   "name": "realme 16 Pro",
+   "status": "in",
+   "price": 44999,
+   "overall": 6.518,
+   "q": 6.556,
+   "scores": {
+    "perf": 4.58,
+    "camera": 6.867,
+    "battery": 7.316,
+    "display": 8.995,
+    "software": 4.377,
+    "build": 7.2,
+    "value": 6.292
+   },
+   "cover": {
+    "perf": 1,
+    "camera": 1,
+    "battery": 1,
+    "display": 1,
+    "software": 1,
+    "build": 1
+   },
+   "rank": {
+    "perf": 21,
+    "camera": 9,
+    "battery": 7,
+    "display": 2,
+    "software": 18,
+    "build": 16,
+    "value": 19,
+    "overall": 16
+   }
+  },
+  {
+   "id": "samsung-galaxy-a37",
+   "name": "Samsung Galaxy A37",
+   "status": "in",
+   "price": 39990,
+   "overall": 6.367,
+   "q": 6.295,
+   "scores": {
+    "perf": 4.998,
+    "camera": 6.617,
+    "battery": 5.539,
+    "display": 6.314,
+    "software": 7.7,
+    "build": 6.6,
+    "value": 6.799
+   },
+   "cover": {
+    "perf": 1,
+    "camera": 1,
+    "battery": 1,
+    "display": 1,
+    "software": 1,
+    "build": 1
+   },
+   "rank": {
+    "perf": 16,
+    "camera": 12,
+    "battery": 19,
+    "display": 20,
+    "software": 2,
+    "build": 17,
+    "value": 17,
+    "overall": 17
+   }
+  },
+  {
+   "id": "samsung-galaxy-s24-fe",
+   "name": "Samsung Galaxy S24 FE",
+   "status": "in",
+   "price": 39999,
+   "overall": 7.323,
+   "q": 7.24,
+   "scores": {
+    "perf": 8.198,
+    "camera": 7.591,
+    "battery": 5.685,
+    "display": 6.175,
+    "software": 7.187,
+    "build": 8.604,
+    "value": 7.818
+   },
+   "cover": {
+    "perf": 1,
+    "camera": 1,
+    "battery": 1,
+    "display": 1,
+    "software": 1,
+    "build": 1
+   },
+   "rank": {
+    "perf": 6,
+    "camera": 4,
+    "battery": 17,
+    "display": 21,
+    "software": 3,
+    "build": 8,
+    "value": 10,
+    "overall": 8
+   }
+  },
+  {
+   "id": "nothing-phone-4a",
+   "name": "Nothing Phone (4a)",
+   "status": "in",
+   "price": 36499,
+   "overall": 6.196,
+   "q": 6.037,
+   "scores": {
+    "perf": 5.1,
+    "camera": 8.141,
+    "battery": 5.801,
+    "display": 6.636,
+    "software": 5.742,
+    "build": 4.804,
+    "value": 7.144
+   },
+   "cover": {
+    "perf": 1,
+    "camera": 1,
+    "battery": 1,
+    "display": 1,
+    "software": 1,
+    "build": 1
+   },
+   "rank": {
+    "perf": 15,
+    "camera": 1,
+    "battery": 16,
+    "display": 16,
+    "software": 11,
+    "build": 21,
+    "value": 16,
+    "overall": 19
+   }
+  },
+  {
+   "id": "tecno-camon-50-ultra",
+   "name": "Tecno Camon 50 Ultra",
+   "status": "in",
+   "price": 39999,
+   "overall": 6.783,
+   "q": 6.707,
+   "scores": {
+    "perf": 4.632,
+    "camera": 8.002,
+    "battery": 6.417,
+    "display": 8.18,
+    "software": 5.606,
+    "build": 7.404,
+    "value": 7.242
+   },
+   "cover": {
+    "perf": 1,
+    "camera": 1,
+    "battery": 1,
+    "display": 1,
+    "software": 1,
+    "build": 1
+   },
+   "rank": {
+    "perf": 20,
+    "camera": 2,
+    "battery": 15,
+    "display": 7,
+    "software": 12,
+    "build": 11,
+    "value": 15,
+    "overall": 11
+   }
+  },
+  {
+   "id": "nothing-phone-4a-pro",
+   "name": "Nothing Phone (4a) Pro",
+   "status": "stretch",
+   "price": 45139,
+   "overall": 6.924,
+   "q": 6.967,
+   "scores": {
+    "perf": 6.15,
+    "camera": 8.092,
+    "battery": 5.927,
+    "display": 8.303,
+    "software": 5.832,
+    "build": 7.5,
+    "value": 6.666
+   },
+   "cover": {
+    "perf": 1,
+    "camera": 1,
+    "battery": 1,
+    "display": 1,
+    "software": 1,
+    "build": 1
+   },
+   "rank": {
+    "perf": 8,
+    "camera": 2,
+    "battery": 16,
+    "display": 7,
+    "software": 9,
+    "build": 11,
+    "value": 18,
+    "overall": 11
+   }
+  },
+  {
+   "id": "samsung-galaxy-s25-fe",
+   "name": "Samsung Galaxy S25 FE",
+   "status": "stretch",
+   "price": 46190,
+   "overall": 7.534,
+   "q": 7.605,
+   "scores": {
+    "perf": 8.533,
+    "camera": 7.881,
+    "battery": 5.795,
+    "display": 6.472,
+    "software": 8.347,
+    "build": 8.6,
+    "value": 7.111
+   },
+   "cover": {
+    "perf": 1,
+    "camera": 1,
+    "battery": 1,
+    "display": 1,
+    "software": 1,
+    "build": 1
+   },
+   "rank": {
+    "perf": 5,
+    "camera": 3,
+    "battery": 17,
+    "display": 17,
+    "software": 1,
+    "build": 9,
+    "value": 17,
+    "overall": 3
+   }
+  },
+  {
+   "id": "nothing-phone-3",
+   "name": "Nothing Phone (3)",
+   "status": "stretch",
+   "price": 45999,
+   "overall": 7.823,
+   "q": 7.892,
+   "scores": {
+    "perf": 9.088,
+    "camera": 8.085,
+    "battery": 6.751,
+    "display": 7.975,
+    "software": 6.849,
+    "build": 8.604,
+    "value": 7.41
+   },
+   "cover": {
+    "perf": 1,
+    "camera": 1,
+    "battery": 1,
+    "display": 1,
+    "software": 1,
+    "build": 1
+   },
+   "rank": {
+    "perf": 2,
+    "camera": 2,
+    "battery": 13,
+    "display": 9,
+    "software": 4,
+    "build": 9,
+    "value": 14,
+    "overall": 1
+   }
+  },
+  {
+   "id": "realme-p4s",
+   "name": "realme P4s",
+   "status": "in",
+   "price": 32498,
+   "overall": 7.432,
+   "q": 7.098,
+   "scores": {
+    "perf": 4.883,
+    "camera": 6.188,
+    "battery": 7.838,
+    "display": 9.193,
+    "software": 5.163,
+    "build": 9.324,
+    "value": 9.434
+   },
+   "cover": {
+    "perf": 1,
+    "camera": 1,
+    "battery": 1,
+    "display": 1,
+    "software": 1,
+    "build": 1
+   },
+   "rank": {
+    "perf": 18,
+    "camera": 16,
+    "battery": 5,
+    "display": 1,
+    "software": 16,
+    "build": 5,
+    "value": 2,
+    "overall": 6
+   }
+  },
+  {
+   "id": "samsung-galaxy-a27",
+   "name": "Samsung Galaxy A27",
+   "status": "in",
+   "price": 29999,
+   "overall": 6.305,
+   "q": 5.933,
+   "scores": {
+    "perf": 4.645,
+    "camera": 6.077,
+    "battery": 5.335,
+    "display": 6.394,
+    "software": 8.14,
+    "build": 5.004,
+    "value": 8.541
+   },
+   "cover": {
+    "perf": 1,
+    "camera": 1,
+    "battery": 1,
+    "display": 1,
+    "software": 1,
+    "build": 1
+   },
+   "rank": {
+    "perf": 19,
+    "camera": 18,
+    "battery": 20,
+    "display": 19,
+    "software": 1,
+    "build": 20,
+    "value": 4,
+    "overall": 18
+   }
+  },
+  {
+   "id": "realme-gt-7t",
+   "name": "realme GT 7T",
+   "status": "in",
+   "price": 42999,
+   "overall": 7.466,
+   "q": 7.462,
+   "scores": {
+    "perf": 8.234,
+    "camera": 6.882,
+    "battery": 8.168,
+    "display": 8.496,
+    "software": 5.394,
+    "build": 7.596,
+    "value": 7.495
+   },
+   "cover": {
+    "perf": 1,
+    "camera": 1,
+    "battery": 1,
+    "display": 1,
+    "software": 1,
+    "build": 1
+   },
+   "rank": {
+    "perf": 5,
+    "camera": 8,
+    "battery": 2,
+    "display": 4,
+    "software": 13,
+    "build": 10,
+    "value": 13,
+    "overall": 5
+   }
+  },
+  {
+   "id": "realme-gt-7",
+   "name": "realme GT 7",
+   "status": "stretch",
+   "price": 45999,
+   "overall": 7.761,
+   "q": 7.829,
+   "scores": {
+    "perf": 9.64,
+    "camera": 7.842,
+    "battery": 8.267,
+    "display": 8.694,
+    "software": 5.354,
+    "build": 7.18,
+    "value": 7.351
+   },
+   "cover": {
+    "perf": 1,
+    "camera": 1,
+    "battery": 1,
+    "display": 1,
+    "software": 1,
+    "build": 1
+   },
+   "rank": {
+    "perf": 1,
+    "camera": 3,
+    "battery": 2,
+    "display": 3,
+    "software": 14,
+    "build": 17,
+    "value": 14,
+    "overall": 2
+   }
+  },
+  {
+   "id": "motorola-edge-70-fusion",
+   "name": "Motorola Edge 70 Fusion",
+   "status": "in",
+   "price": 30489,
+   "overall": 7.479,
+   "q": 7.059,
+   "scores": {
+    "perf": 5.359,
+    "camera": 7.142,
+    "battery": 7.101,
+    "display": 8.418,
+    "software": 5.212,
+    "build": 9.125,
+    "value": 10
+   },
+   "cover": {
+    "perf": 1,
+    "camera": 1,
+    "battery": 1,
+    "display": 1,
+    "software": 1,
+    "build": 0.8
+   },
+   "rank": {
+    "perf": 11,
+    "camera": 5,
+    "battery": 11,
+    "display": 5,
+    "software": 15,
+    "build": 6,
+    "value": 1,
+    "overall": 3
+   }
+  },
+  {
+   "id": "samsung-galaxy-a56",
+   "name": "Samsung Galaxy A56",
+   "status": "in",
+   "price": 34199,
+   "overall": 6.712,
+   "q": 6.469,
+   "scores": {
+    "perf": 5.655,
+    "camera": 6.517,
+    "battery": 5.269,
+    "display": 6.427,
+    "software": 6.548,
+    "build": 8.4,
+    "value": 8.17
+   },
+   "cover": {
+    "perf": 1,
+    "camera": 1,
+    "battery": 1,
+    "display": 1,
+    "software": 1,
+    "build": 1
+   },
+   "rank": {
+    "perf": 9,
+    "camera": 14,
+    "battery": 21,
+    "display": 17,
+    "software": 5,
+    "build": 9,
+    "value": 5,
+    "overall": 12
+   }
+  },
+  {
+   "id": "xiaomi-14-civi",
+   "name": "Xiaomi 14 Civi",
+   "status": "in",
+   "price": 44999,
+   "overall": 6.168,
+   "q": 6.203,
+   "scores": {
+    "perf": 7.555,
+    "camera": 7.777,
+    "battery": 5.636,
+    "display": 7.085,
+    "software": 2.666,
+    "build": 6.5,
+    "value": 5.954
+   },
+   "cover": {
+    "perf": 1,
+    "camera": 1,
+    "battery": 1,
+    "display": 1,
+    "software": 1,
+    "build": 1
+   },
+   "rank": {
+    "perf": 7,
+    "camera": 3,
+    "battery": 18,
+    "display": 14,
+    "software": 21,
+    "build": 18,
+    "value": 21,
+    "overall": 20
+   }
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+Under ₹45,000 — Dark Tech Keynote · Lemo-Opuscar
+
+An interactive HTML report (phones-under-45k.html), not a film: no voice, music or sound.
+
+Picture
+- Everything on the page is drawn in code (src/report.js, src/report.css, tools/build.mjs): grid, tiles, charts, tables and the to-scale phone outlines, which are drawn from published dimensions. No generated, stock or press images.
+- No logos, product photos or operating-system screenshots. Phone, brand and store names are trademarks of their owners, used only to identify the products compared; no affiliation or endorsement is implied.
+- poster.jpg is a screenshot of the report.
+
+Fonts (SIL Open Font License 1.1; licence files in fonts/src/*/OFL.txt; subset and embedded in the HTML)
+- Inter — Copyright 2020 The Inter Project Authors (github.com/rsms/inter)
+- Inter Tight — Copyright 2022 The Inter Project Authors (github.com/rsms/inter-tight)
+- JetBrains Mono — Copyright 2020 The JetBrains Mono Project Authors (github.com/JetBrains/JetBrainsMono)
+
+Data (facts, quoted and linked, not copied material; every figure is in FACTS.md with its source URL, checked 1 Dec 2026)
+- Prices: live Amazon.in and Flipkart listings; launch and brand-store prices from OnePlus.in, iQOO, 91mobiles, Gadgets 360, MyMobileIndia and PaidFreeDroid; cross-checks on Pricekeeda
+- Reviews and expert ratings: Gadgets 360, 91mobiles
+- Benchmarks: nanoreview (AnTuTu v11 and Geekbench 6 aggregates), 91mobiles' lab (realme P4s; PCMark for seven phones), Gadgets 360 (PCMark)
+- Specs and single figures: brand spec pages (OnePlus.in, iQOO), 91mobiles, Gadgets 360, nanoreview, NotebookCheck, Smartprix, Beebom, MyMobileIndia, Gizmochina, PaidFreeDroid
+- Market: The Economic Times (Techarc figures), Mashable India, 91mobiles, Beebom
+- The scores are this report's own calculations from those figures (tools/cats.mjs; formulas printed in the report). The expert ratings stay the outlets' own.
+
+Sound
+- None.

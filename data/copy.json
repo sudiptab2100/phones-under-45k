@@ -1,0 +1,76 @@
+{
+  "answer": {
+    "h": "Buy the Redmi Turbo 5.",
+    "dek": "No phone wins everything: seven different phones win the seven categories, and the Turbo 5 wins none. It is the only phone under the cap with no category score below 6.5. The POCO X8 Pro runs it close for ₹4,000 less, and the Motorola Edge 70 Fusion comes third at ₹30,489, a reseller price. ₹999 over the cap, the Nothing Phone (3) edges it overall."
+  },
+  "why": {
+    "overall": "Top three in performance and build, and no category below 6.5. Every other phone under the cap has at least one.",
+    "perf": "Snapdragon 8s Gen 4, 2.34M in AnTuTu. A 2025 phone: security updates end in 2028.",
+    "camera": "The longest zoom under the cap: a 50 MP 3.5× telephoto.",
+    "battery": "9,020 mAh, the biggest battery here, with 90 W charging.",
+    "display": "Claims 6,500 nits at 144 Hz. No lab has measured it.",
+    "software": "Six years of Android and security updates from June 2026: to 2032.",
+    "build": "IP68 + IP69, aluminium frame, 159 g and 5.99 mm thin.",
+    "value": "₹30,489 for an all-round 7.1, third overall. A reseller price on Amazon.in; Flipkart lists ₹37,999."
+  },
+  "boards": {
+    "perf": {
+      "finding": "A 2025 phone is still the fastest under the cap.",
+      "dek": "The OPPO K13 Turbo Pro scores 2.34M. Five phones come within 16% of it: the Motorola Edge 70 Pro, Redmi Turbo 5, POCO X8 Pro, realme GT 7T and Galaxy S24 FE. The Xiaomi 14 Civi follows at 1.81M; the other fourteen score 0.90–1.37M, about 39–58% of the K13. The K13’s updates end in 2027 (Android) and 2028 (security). ₹999 over the cap, the realme GT 7 scores higher still: 2.51M."
+    },
+    "camera": {
+      "finding": "Only four phones under the cap have a telephoto. They take the top four places.",
+      "dek": "The Nothing Phone (4a) zooms 3.5×, the Tecno Camon 50 Ultra and Galaxy S24 FE 3×, and the Xiaomi 14 Civi 2×. Half of each score is the expert rating, so a big megapixel count alone does not lift a phone: the three 200 MP phones place no higher than #9."
+    },
+    "battery": {
+      "finding": "Fourteen of twenty-one phones under the cap carry 6,500 mAh or more. The vivo T5 Pro carries 9,020.",
+      "dek": "The rest carry 4,700–5,400 mAh: the Galaxy S24 FE and Xiaomi 14 Civi 4,700; the Motorola Edge 70 and Galaxy A27, A37 and A56 5,000; the Nothing Phone (4a) 5,400. The realme GT 7T is second, with 7,000 mAh and 120 W charging, the most under the cap. No lab has published a PCMark run for the T5 Pro; the OnePlus Nord CE 6 ran longest, 25.3 h on 8,000 mAh. PCMark runs are shown, not scored."
+    },
+    "display": {
+      "finding": "Two realmes claim 6,500 nits and take the top two places. A lab measured one at 2,648.",
+      "dek": "NotebookCheck measured the realme 16 Pro at 2,648 nits in HDR and 1,526 nits at 18% APL, with 120 Hz PWM dimming. No lab has measured the realme P4s. Every phone is scored on its published peak; score both realmes at 2,648 and the Motorola Edge 70 Pro (5,200 nits, 144 Hz) leads."
+    },
+    "software": {
+      "finding": "Eight phones under the cap get security patches until 2032. Only two Samsungs get Android upgrades that long.",
+      "dek": "Promises run from launch, so a phone’s age counts. The Galaxy A27 and A37 get six years of both from 2026. The Galaxy S24 FE’s seven years began in September 2024 and end in 2031, like the Galaxy A56’s six from March 2025. The Xiaomi 14 Civi and OPPO K13 Turbo Pro end first: Android in 2027, security in 2028."
+    },
+    "build": {
+      "finding": "Three phones score 9.6. The Motorola Edge 70 is also the lightest and thinnest phone here.",
+      "dek": "All three pair a metal frame with IP68 and IP69 or IP69K. The Edge 70 weighs 159 g and measures 5.99 mm; the next lightest, the Tecno Camon 50 Ultra, weighs 178 g. At the bottom, the OPPO K13 Turbo Pro is rated for water only, and the Galaxy A27 and Nothing Phone (4a) are IP64 with plastic frames."
+    },
+    "value": {
+      "finding": "The second-cheapest phone gives the most for the money.",
+      "dek": "The Motorola Edge 70 Fusion costs ₹30,489 for an all-round 7.1, third overall: 7,000 mAh, a 5,200-nit 144 Hz screen, IP68 and IP69. The trade-offs: a mid-range Snapdragon 7s Gen 4 (1.15M, #11 for performance), no telephoto, and updates to 2029 (Android) and 2031 (security). The price is from an Amazon.in reseller; at Flipkart’s ₹37,999 it would fall to #7 and the realme P4s (₹32,498) would lead. The Galaxy A27 is cheapest at ₹29,999 and #4 for value."
+    }
+  },
+  "vmap": {
+    "h": "Up and to the left is better. The Motorola Edge 70 Fusion sets the line."
+  },
+  "verdict": {
+    "h": "Buy the Redmi Turbo 5 if you want the best all-rounder under ₹45,000.",
+    "dek": "Its camera ranks #13 of 21. ₹999 over the cap, the Nothing Phone (3) edges it, 7.82 to 7.78, with a better camera and chip but a smaller battery (5,500 mAh), at a limited-time Amazon.in price. The POCO X8 Pro shares its chip, screen and charging for ₹4,000 less, with 6,500 mAh and a weaker-rated camera.",
+    "for_k": {
+      "perf": "Gaming first",
+      "camera": "Photos first",
+      "battery": "Battery first",
+      "display": "Screen first",
+      "software": "Updates first",
+      "build": "Toughness first",
+      "value": "Value first"
+    },
+    "for": {
+      "perf": "Updates end in 2027 (Android) and 2028 (security). The Motorola Edge 70 Pro is 7% slower in AnTuTu, gets security patches to 2032 and costs ₹3,000 less on Amazon.in.",
+      "camera": "The catch: IP64 and the lowest build score. The Tecno Camon 50 Ultra is a close second, with a 3× telephoto, a brighter screen (4,500 vs 1,600 nits) and IP68 + IP69K.",
+      "battery": "9,020 mAh at 90 W. No lab battery test has been published; the OnePlus Nord CE 6 ran longest in PCMark (25.3 h).",
+      "display": "6,500 nits claimed, 144 Hz, and second for value. No lab has measured it; if both realmes were scored at the 16 Pro’s measured 2,648 nits, the Motorola Edge 70 Pro would lead.",
+      "software": "Six years to 2032, and the cheapest phone here. The catch: the lowest AnTuTu (0.90M), 5,000 mAh at 25 W, and IP64.",
+      "build": "The POCO X8 Pro and Redmi Turbo 5 also score 9.6, with bigger batteries.",
+      "value": "An all-round 7.1, third overall. The price is from an Amazon.in reseller; at Flipkart’s ₹37,999 the realme P4s would be the better buy."
+    }
+  },
+  "method": {
+    "price": "Base variant, at its selling price on Amazon.in, Flipkart or the brand’s own store, from live listings on 1 Dec 2026. Where the base was out of stock, the next variant up is priced: the 12/256 of the OPPO K13 Turbo Pro, realme GT 7T and realme GT 7. Bank offers, exchange bonuses and coupons are not counted. Four prices need extra care; see Not verified. A phone up to ₹2,000 over the cap is marked <b>stretch</b>: it is shown in every ranking, below a dashed line, and cannot win.",
+    "bench": "AnTuTu v11 and Geekbench 6 scores are nanoreview aggregates of user runs, except the realme P4s’s, which come from 91mobiles’ lab and review. PCMark Work battery runs come from Gadgets 360, or from 91mobiles’ lab for seven phones; the iQOO Z11’s is Work 3.1. They are shown, not scored. Peak brightness is as published by each brand.",
+    "expert": "Gadgets 360 and 91mobiles each rate six categories out of 10. Where both reviewed a phone (14 of 25), the two ratings are averaged. Where only one did, its rating is moved by half the average gap between the outlets, so every phone sits on the same two-outlet scale. The average gaps:"
+  }
+}
